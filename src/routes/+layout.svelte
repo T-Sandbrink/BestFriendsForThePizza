@@ -1,9 +1,16 @@
+<script>
+    import Header from "$lib/header/Header.svelte";
+    import Footer from "$lib/footer/Footer.svelte";
+</script>
+
 <main
-    class="bg-red-500 flex min-h-screen min-w-screen flex-col items-center justify-center overflow-hidden"
+        class="bg-backgroundLight flex min-h-screen w-full justify-center text-black "
 >
-    <div
-        class="flex w-[98%] max-w-[1800px] flex-col content-center items-center justify-center"
-    >
-        <slot />
+    <div class="flex w-[98%] max-w-[1800px] flex-col content-center items-stretch">
+        <Header />
+        <div class="flex w-[80%] flex-col">
+            <slot />
+        </div>
+        <Footer />
     </div>
 </main>
